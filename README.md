@@ -7,3 +7,5 @@ Practice labs and mini-projects completed while learning JavaScript foundations.
 - [Build a Sentence Maker](./sentence-maker/README.md) — `sentence-maker/script.js`
 - [Teacher Chatbot](./teacher-chatbot/README.md) — `teacher-chatbot/script.js`
 - [Trivia Bot](./trivia-bot/README.md) — `trivia-bot/script.js`
+
+- [String Inspector](./fcc-string-inspector/README.md) — `./fcc-string-inspector/script.js`
