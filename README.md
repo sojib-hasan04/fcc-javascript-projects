@@ -3,7 +3,7 @@
 Practice labs and mini-projects completed while learning JavaScript foundations.
 
 ## Projects
-* [Greeting Bot](./greeting-bot/README.md) — `greeting-bot/script.js`
-* [Trivia Bot](./trivia-bot/README.md) — `trivia-bot/script.js`
-
-* [Build a Sentence Maker](./SENTENCE-MAKER/README.md) – `SENTENCE-MAKER/script.js`
+- [Greeting Bot](./greeting-bot/README.md) — `greeting-bot/script.js`
+- [Build a Sentence Maker](./sentence-maker/README.md) — `sentence-maker/script.js`
+- [Teacher Chatbot](./teacher-chatbot/README.md) — `teacher-chatbot/script.js`
+- [Trivia Bot](./trivia-bot/README.md) — `trivia-bot/script.js`
