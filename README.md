@@ -11,3 +11,5 @@ Practice labs and mini-projects completed while learning JavaScript foundations.
 - [String Inspector](./fcc-string-inspector/README.md) — `./fcc-string-inspector/script.js`
 
 Build a String Formatter | [README](./string-formatter/README.md) | [script.js](./string-formatter/script.js) |
+
+| 5 | String Transformer | [`README.md`](./string-transformer/README.md) | [`script.js`](./string-transformer/script.js) | `replace()`, `replaceAll()`, `repeat()`, `trimEnd()`, Method Chaining |
