@@ -9,3 +9,5 @@ Practice labs and mini-projects completed while learning JavaScript foundations.
 - [Trivia Bot](./trivia-bot/README.md) — `trivia-bot/script.js`
 
 - [String Inspector](./fcc-string-inspector/README.md) — `./fcc-string-inspector/script.js`
+
+Build a String Formatter | [README](./string-formatter/README.md) | [script.js](./string-formatter/script.js) |
